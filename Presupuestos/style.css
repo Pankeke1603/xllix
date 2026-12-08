@@ -1,0 +1,20 @@
+*{box-sizing:border-box}body{margin:0;background:#f1f5f9;color:#17283b;font:18px system-ui,sans-serif}header{background:#174a80;color:white;padding:20px;text-align:center;font-weight:700;font-size:23px}main{max-width:680px;margin:auto;padding:16px}section{background:white;border-radius:14px;padding:18px;margin-bottom:16px}h1,h2{margin:10px 0 16px}h2{font-size:21px}label{display:block;margin:12px 0;font-weight:600}input,textarea{display:block;width:100%;font:inherit;padding:12px;border:1px solid #aeb9c6;border-radius:8px;margin-top:6px;color:inherit;background:white}button{font:600 17px system-ui;min-height:48px;width:100%;border:0;border-radius:9px;background:#174a80;color:white;padding:12px;margin:6px 0;cursor:pointer}.trabajo{border:1px solid #d5dfe9;border-radius:10px;padding:12px;margin:12px 0}.borrar{background:#fce8e8;color:#8b2323}#total{color:#17643e}#impreso{display:none}.fila{display:flex;justify-content:space-between;gap:15px;border-bottom:1px solid #ddd;padding:12px 0}.fila span:last-child{white-space:nowrap}#historial article{border-top:1px solid #ddd;padding:10px 0}#estado{font-size:15px}
+@page {size:A4 portrait;margin:0}
+@media print {
+ html,body{margin:0;padding:0;background:white;color:black;font:10.5pt Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ header,.no-print,#editor{display:none!important}main{max-width:none;padding:0;margin:0}
+ #impreso{display:block;width:100%;padding:20mm 27mm 17mm 19mm;margin:0;border-radius:0;background:white}
+ .cabecera-papel{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:9mm;gap:12mm}
+ .emisor,.cliente-papel{border:1.3pt solid black;white-space:pre-line;overflow-wrap:anywhere;min-height:29mm;display:flex;align-items:center;padding:4mm}
+ .emisor{width:60mm;font-size:19pt;font-weight:bold;justify-content:center;line-height:1.45}
+ .cliente-papel{width:49mm;font-size:13pt;line-height:1.35}
+ .tabla-papel{width:100%;border-collapse:collapse;table-layout:fixed;font-size:10pt}
+ .tabla-papel td{border:.65pt solid black;padding:1mm;text-align:center;white-space:pre-line;overflow-wrap:anywhere;vertical-align:middle}
+ .tabla-papel .titulo-papel{font-size:16pt;font-weight:bold}.rotulo,.columnas-papel,.obra-papel{font-weight:bold}
+ .tabla-papel .columnas-papel{height:17mm}.tabla-papel .obra-papel{border-top:5mm solid white;outline:.65pt solid black;padding:1mm}
+ .detalle-papel{border:.65pt solid black}.detalle-papel tr{break-inside:avoid}.detalle-papel td{border:0;padding:.6mm 1mm;vertical-align:top}
+ .detalle-papel tr:first-child td{padding-top:10mm}.detalle-papel .descripcion-papel{text-align:left}.detalle-papel .dinero-papel{text-align:right;white-space:nowrap;overflow-wrap:normal}
+ .detalle-papel .relleno-papel{height:40mm}.totales-papel{break-inside:avoid}.tabla-papel .importe-papel{text-align:left;font-weight:bold}.tabla-papel .total-papel{height:10mm;font-weight:bold}
+ .observaciones-papel{display:grid;grid-template-columns:38% 62%;border:.65pt solid black;margin-top:5mm;min-height:35mm;break-inside:avoid}
+ .rotulo-observaciones{display:flex;justify-content:center;align-items:center;color:red;font-weight:bold;border-right:.65pt solid black}.texto-observaciones{white-space:pre-wrap;padding:4mm 1mm;line-height:1.45;overflow-wrap:anywhere}
+}
